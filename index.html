@@ -6,9 +6,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Analyse de sentiment</title>
   <script type="module" src="/main.mjs"></script>
+  <script type="module" src="/info.mjs"></script>
 </head>
 
 <body>
+  <hr>
+
+  <h2>Génération de texte avec Qwen</h2>
+
+  <label for="question">Votre question :</label>
+  <br>
+  <textarea id="question" rows="4" cols="50">Écris un algorithme de tri rapide en JavaScript.</textarea>
+
+  <br>
+  <button id="generer">Générer</button>
+
+  <p id="statut"></p>
+  <pre id="reponse" style="white-space: pre-wrap;"></pre>
   <h1>Analyse de sentiment avec l'IA</h1>
 
   <label for="avis">Saisissez un avis :</label>
@@ -23,4 +37,3 @@
 </body>
 
 </html>
-
