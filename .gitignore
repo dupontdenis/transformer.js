@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.vite/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local environment files
+.env*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
